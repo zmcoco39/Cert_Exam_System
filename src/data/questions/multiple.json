@@ -1,0 +1,12 @@
+[
+  { "q": "以下哪些是 JavaScript 的数据类型？", "options": ["String", "Number", "Array", "Boolean", "Object"], "answer": ["A", "B", "D"] },
+  { "q": "Vue 3 的生命周期钩子包括以下哪些？", "options": ["onMounted", "onUpdated", "onUnmounted", "componentDidMount", "useEffect"], "answer": ["A", "B", "C"] },
+  { "q": "以下哪些是 HTTP 的请求方法？", "options": ["GET", "POST", "DELETE", "UPDATE", "PUT"], "answer": ["A", "B", "C", "E"] },
+  { "q": "以下哪些是 Git 的基本操作？", "options": ["commit", "push", "clone", "compile", "merge"], "answer": ["A", "B", "C", "E"] },
+  { "q": "以下哪些是 CSS 布局方式？", "options": ["Flexbox", "Grid", "Float", "Table", "Position"], "answer": ["A", "B", "C", "E"] },
+  { "q": "以下哪些是常用的前端构建工具？", "options": ["Webpack", "Vite", "Rollup", "Node.js", "Parcel"], "answer": ["A", "B", "C", "E"] },
+  { "q": "以下哪些是数据库设计规范？", "options": ["第一范式", "第二范式", "第三范式", "第四范式", "第五范式"], "answer": ["A", "B", "C"] },
+  { "q": "以下哪些是 RESTful API 的设计原则？", "options": ["无状态", "可缓存", "分层系统", "统一接口", "双向绑定"], "answer": ["A", "B", "C", "D"] },
+  { "q": "以下哪些是 TypeScript 的特性？", "options": ["静态类型检查", "接口", "泛型", "装饰器", "原型链"], "answer": ["A", "B", "C", "D"] },
+  { "q": "以下哪些是常见的 Web 攻击方式？", "options": ["XSS", "CSRF", "SQL注入", "DDOS", "HTTPS"], "answer": ["A", "B", "C", "D"] }
+]

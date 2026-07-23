@@ -1,0 +1,62 @@
+[
+  {
+    "subject": "计算机基础",
+    "items": [
+      { "q": "计算机中，1KB 等于多少字节？", "options": ["1000", "1024", "512", "2048"], "answer": "B" },
+      { "q": "以下哪种编程语言是解释型语言？", "options": ["C++", "Java", "Python", "Rust"], "answer": "C" },
+      { "q": "HTTP 协议的默认端口号是多少？", "options": ["80", "443", "8080", "22"], "answer": "A" },
+      { "q": "HTML 是什么的缩写？", "options": ["超文本传输协议", "超文本标记语言", "层叠样式表", "脚本语言"], "answer": "B" },
+      { "q": "以下哪个不是操作系统？", "options": ["Windows", "Linux", "Photoshop", "macOS"], "answer": "C" }
+    ]
+  },
+  {
+    "subject": "数据结构",
+    "items": [
+      { "q": "栈（Stack）的特点是什么？", "options": ["先进先出", "先进后出", "随机访问", "顺序存储"], "answer": "B" },
+      { "q": "以下哪种排序算法的平均时间复杂度最低？", "options": ["冒泡排序", "快速排序", "选择排序", "插入排序"], "answer": "B" },
+      { "q": "二叉树的深度优先遍历不包括以下哪种？", "options": ["前序遍历", "中序遍历", "后序遍历", "层次遍历"], "answer": "D" },
+      { "q": "哈希表的时间复杂度（平均情况）是多少？", "options": ["O(1)", "O(log n)", "O(n)", "O(n²)"], "answer": "A" },
+      { "q": "链表相比数组的优势是什么？", "options": ["随机访问快", "插入删除效率高", "内存连续", "缓存友好"], "answer": "B" }
+    ]
+  },
+  {
+    "subject": "网络原理",
+    "items": [
+      { "q": "TCP/IP 协议栈共有几层？", "options": ["4层", "5层", "7层", "3层"], "answer": "A" },
+      { "q": "以下哪个 IP 地址是私有地址？", "options": ["8.8.8.8", "192.168.1.1", "1.1.1.1", "172.32.0.1"], "answer": "B" },
+      { "q": "DNS 的作用是什么？", "options": ["域名解析", "路由选择", "数据加密", "负载均衡"], "answer": "A" },
+      { "q": "OSI 参考模型中，HTTP 协议工作在哪个层次？", "options": ["应用层", "传输层", "网络层", "会话层"], "answer": "A" },
+      { "q": "IPv6 地址的长度是多少位？", "options": ["32位", "64位", "128位", "256位"], "answer": "C" }
+    ]
+  },
+  {
+    "subject": "数据库",
+    "items": [
+      { "q": "SQL 中用于查询的关键字是什么？", "options": ["INSERT", "UPDATE", "SELECT", "DELETE"], "answer": "C" },
+      { "q": "以下哪个不是关系型数据库？", "options": ["MySQL", "PostgreSQL", "MongoDB", "Oracle"], "answer": "C" },
+      { "q": "数据库事务的 ACID 特性不包括以下哪个？", "options": ["原子性", "一致性", "隔离性", "持久性", "并发性"], "answer": "E" },
+      { "q": "索引的主要作用是什么？", "options": ["增加存储空间", "提高查询速度", "保证数据完整性", "数据加密"], "answer": "B" },
+      { "q": "SQL 中 INNER JOIN 的作用是？", "options": ["左连接", "右连接", "内连接", "全外连接"], "answer": "C" }
+    ]
+  },
+  {
+    "subject": "前端开发",
+    "items": [
+      { "q": "Vue 3 中 Composition API 的主要优势是什么？", "options": ["更好的类型推断", "逻辑复用更方便", "代码体积更小", "渲染性能更好"], "answer": "B" },
+      { "q": "CSS 中 flex 布局的主轴方向默认是什么？", "options": ["row", "column", "row-reverse", "column-reverse"], "answer": "A" },
+      { "q": "JavaScript 中 undefined == null 的结果是？", "options": ["true", "false", "TypeError", "NaN"], "answer": "A" },
+      { "q": "React 中 useState 返回的是什么？", "options": ["一个值", "一个数组", "一个对象", "一个函数"], "answer": "B" },
+      { "q": "以下哪个不是 JavaScript 的基本数据类型？", "options": ["String", "Number", "Array", "Boolean"], "answer": "C" }
+    ]
+  },
+  {
+    "subject": "软件工程",
+    "items": [
+      { "q": "敏捷开发的核心价值观不包括以下哪个？", "options": ["个体和交互", "工作的软件", "详尽的文档", "客户合作"], "answer": "C" },
+      { "q": "Git 中用于提交更改的命令是？", "options": ["git add", "git commit", "git push", "git pull"], "answer": "B" },
+      { "q": "单元测试的主要目的是什么？", "options": ["验证整个系统", "验证单个函数/方法", "性能测试", "安全测试"], "answer": "B" },
+      { "q": "CI/CD 代表什么？", "options": ["持续集成/持续交付", "客户信息/客户数据", "代码输入/代码输出", "配置项/配置数据"], "answer": "A" },
+      { "q": "以下哪个不是设计模式？", "options": ["单例模式", "工厂模式", "继承模式", "观察者模式"], "answer": "C" }
+    ]
+  }
+]

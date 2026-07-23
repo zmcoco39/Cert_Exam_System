@@ -1,0 +1,17 @@
+[
+  { "q": "JavaScript 是一种编译型语言。", "answer": "B" },
+  { "q": "CSS 中，z-index 属性只对定位元素有效。", "answer": "A" },
+  { "q": "HTTP/2 支持多路复用。", "answer": "A" },
+  { "q": "MySQL 是一种非关系型数据库。", "answer": "B" },
+  { "q": "Docker 容器与宿主机共享操作系统内核。", "answer": "A" },
+  { "q": "在 Vue 中，v-model 是单向数据绑定。", "answer": "B" },
+  { "q": "TCP 是面向连接的协议。", "answer": "A" },
+  { "q": "JavaScript 中，let 声明的变量有变量提升。", "answer": "B" },
+  { "q": "React 的 Virtual DOM 比直接操作真实 DOM 性能更差。", "answer": "B" },
+  { "q": "Linux 中的 chmod 命令用于修改文件权限。", "answer": "A" },
+  { "q": "Git 中的分支合并只能使用 merge 命令。", "answer": "B" },
+  { "q": "Promise 中的 then() 方法会返回一个新的 Promise。", "answer": "A" },
+  { "q": "CSS Grid 布局中，grid-template-columns 可以定义列宽。", "answer": "A" },
+  { "q": "Node.js 是基于 Chrome V8 引擎构建的。", "answer": "A" },
+  { "q": "HTTPS 协议使用 443 端口。", "answer": "A" }
+]
